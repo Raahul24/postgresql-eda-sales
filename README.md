@@ -233,4 +233,4 @@ This project is for educational and analytical purposes.
 
 ## 👤 Author
 
-Created with PostgreSQL & DataCamp DataLab | December 2024
+Created with PostgreSQL & DataCamp DataLab | Oct 2024
