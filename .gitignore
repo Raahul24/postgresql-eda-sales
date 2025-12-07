@@ -1,0 +1,21 @@
+# PostgreSQL
+*.sql.bak
+
+# Database dumps
+*.dump
+*.backup
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+*.log
+
+# Temp files
+*.tmp
+*~
